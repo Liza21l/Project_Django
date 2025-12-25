@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>Create Post</h1>
+    <form>
+        <h3>{{ form.content.label }}</h3>
+        {{ form.content }}
+        <input type="submit">
+    </form>
+{% endblock %}
