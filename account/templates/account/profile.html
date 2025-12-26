@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+ <p>{{user.username}}</p>
+
+{% if request.user in user.followers.all %}
+
+    <a href="{% url 'account:unsubscribe' user.id %}">Відписатися</a>
+    {% else %}
+        <a href="{% url 'account:subscribe' user.id %}">Підписатися</a>
+
+{% endif %}
+
+
+{% endblock %}
