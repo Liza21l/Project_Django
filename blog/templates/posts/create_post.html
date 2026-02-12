@@ -2,9 +2,10 @@
 
 {% block content %}
     <h1>Create Post</h1>
-    <form>
+    <form method="post">
+        {% csrf_token %}
         <h3>{{ form.content.label }}</h3>
-        {{ form.content }}
+        {{ form.content }}<br>
         <input type="submit">
     </form>
 {% endblock %}

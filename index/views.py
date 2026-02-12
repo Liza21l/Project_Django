@@ -8,12 +8,14 @@ def index(request):
         template_name='index.html',
         context={
             "user": {
-                "name": "Vlad",
+                "name": "Liza",
                 "password": "safsdfdfgdg"
             }
         }
     )
 
+def about(request):
+    return render(request, 'about.html')
 
 def create_post(request):
     form = PostForm()
